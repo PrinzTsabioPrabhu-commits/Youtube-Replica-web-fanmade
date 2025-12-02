@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrinzTube Max</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="https://pnglove.com/data/img/227_HbT3.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css"> <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-minimal">
+        <div class="container-fluid">
+            <a id="home-button" class="navbar-brand" href="#"><i class="bi bi-play-circle-fill"></i> PrinzTube Max</a>
+            
+            <div class="search-form-container">
+                <form id="search-form" class="d-flex w-100" role="search">
+                    <input id="search-input" class="form-control me-0" type="search" placeholder="Cari Video..." aria-label="Search" required>
+                    <button class="btn" type="submit"><i class="bi bi-search"></i></button>
+                </form>
+            </div>
+
+            <button class="btn btn-outline-danger" type="button"><i class="bi bi-person-circle me-1"></i> Masuk</button>
+        </div>
+    </nav>
+
+    <div class="container py-4"> <h2 class="mb-4 text-dark"></h2>
+        
+        <div class="d-flex mb-4 gap-2 flex-wrap">
+            
+            <select id="filter-date" class="form-select form-select-sm" style="width: 180px;">
+                <option value="any" selected>Tanggal Unggah: Semua</option>
+                <option value="hour">Tanggal Unggah: 1 Jam Terakhir</option>
+                <option value="today">Tanggal Unggah: Hari Ini</option>
+                <option value="week">Tanggal Unggah: Minggu Ini</option>
+                <option value="month">Tanggal Unggah: Bulan Ini</option>
+                <option value="year">Tanggal Unggah: Tahun Ini</option>
+            </select>
+
+            <select id="filter-order" class="form-select form-select-sm" style="width: 200px;">
+                <option value="viewCount" selected>Urutkan: Jumlah Tontonan</option>
+                <option value="relevance">Urutkan: Relevansi</option>
+                <option value="date">Urutkan: Tanggal Unggah</option>
+                <option value="rating">Urutkan: Rating</option>
+            </select>
+            
+            <select id="filter-type" class="form-select form-select-sm" style="width: 150px;">
+                <option value="video" selected>Jenis: Video</option>
+                <option value="channel">Jenis: Channel</option>
+                <option value="playlist">Jenis: Playlist</option>
+            </select>
+
+             <select id="filter-duration" class="form-select form-select-sm" style="width: 150px;">
+                <option value="long" selected>Durasi: Panjang (&gt; 20m)</option>
+                <option value="any">Durasi: Semua</option>
+                <option value="short">Durasi: Pendek (&lt; 4m)</option>
+                <option value="medium">Durasi: Sedang (4-20m)</option>
+            </select>
+
+            <button id="reset-filters" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-counterclockwise"></i> Reset</button>
+        </div>
+        
+        <div id="video-list" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+            </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="script.js"></script> 
+</body>
+</html>
